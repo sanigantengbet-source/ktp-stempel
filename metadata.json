@@ -1,0 +1,6 @@
+{
+  "name": "Stempel KTP",
+  "description": "Alat watermark KTP diagonal 100% lokal di browser. Tambahkan keperluan, penerima, dan tanggal tanpa mengirim foto ke server.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
